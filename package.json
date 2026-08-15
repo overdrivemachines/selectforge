@@ -1,0 +1,58 @@
+{
+  "name": "selectforge",
+  "version": "0.1.0",
+  "description": "A powerful, dependency-free select, combobox, and multi-select library for vanilla JavaScript.",
+  "type": "module",
+  "main": "./dist/selectforge.umd.cjs",
+  "module": "./dist/selectforge.js",
+  "style": "./dist/selectforge.css",
+  "exports": {
+    ".": {
+      "import": "./dist/selectforge.js",
+      "require": "./dist/selectforge.umd.cjs"
+    },
+    "./css": "./dist/selectforge.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "lint": "eslint src tests",
+    "format": "prettier --write .",
+    "prepublishOnly": "bun run test:run && bun run build"
+  },
+  "keywords": [
+    "select",
+    "dropdown",
+    "multiselect",
+    "combobox",
+    "autocomplete",
+    "vanilla-javascript",
+    "bootstrap",
+    "form",
+    "searchable-select"
+  ],
+  "license": "MIT",
+  "sideEffects": [
+    "*.css",
+    "*.scss"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "eslint": "^10.8.1",
+    "prettier": "^3.9.6",
+    "sass": "^1.102.0",
+    "vite": "^8.2.1",
+    "vitest": "^4.1.10"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
